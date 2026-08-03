@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mujtaba Mahmood Raja — AI &amp; Full-Stack Developer</title>
+  <meta name="description" content="Mujtaba Mahmood Raja — Full-stack & AI developer from Lahore. React Native, Expo, Supabase, OpenAI, Computer Vision. Final-year BS Computer Science @ UMT." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#home" class="brand">MR<span class="brand-dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-sm">Let's talk</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-inner reveal">
+      <p class="eyebrow">📍 Lahore, Pakistan · Available for work</p>
+      <h1 class="hero-title">
+        Hi, I'm Mujtaba — I build<br />
+        <span class="grad">AI-powered products</span> across<br />
+        <span class="grad-2">mobile and web</span>.
+      </h1>
+      <p class="hero-sub">
+        Final-year Computer Science student and full-stack developer specializing in
+        React Native, AI integration, and computer vision. I take products from an idea
+        all the way to a live App Store listing — two of my apps are already in users' hands.
+      </p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>10+</strong><span>Projects built</span></div>
+        <div class="stat"><strong>2</strong><span>Apps live on the App Store</span></div>
+        <div class="stat"><strong>Mobile · Web · AI</strong><span>Full-stack</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <p class="section-kicker">Selected work</p>
+      <h2>Products I've designed, built &amp; shipped</h2>
+      <p class="section-lead">Real, working products — most with an AI core, a full backend, and a real business model.</p>
+    </div>
+
+    <p class="group-label reveal">AI Mobile Apps</p>
+    <div class="projects">
+
+      <!-- HelloLeaf -->
+      <article class="card featured reveal">
+        <div class="card-media media-leaf">
+          <span class="status status-live">● Live on App Store</span>
+          <img class="app-tile" src="assets/helloleaf.png" alt="HelloLeaf app icon" />
+        </div>
+        <div class="card-body">
+          <h3>HelloLeaf</h3>
+          <p class="card-tag">AI Plant Care &amp; Identification · iOS</p>
+          <p class="card-desc">A cross-platform app that helps users identify and care for their plants. Point the camera at any plant to identify the species and diagnose diseases with AI vision, plus care guides and watering reminders. Built end-to-end and shipped to the App Store.</p>
+          <div class="tags">
+            <span>React Native</span><span>Expo</span><span>TypeScript</span><span>Supabase</span><span>OpenAI Vision</span>
+          </div>
+          <div class="card-links">
+            <a href="https://apps.apple.com/app/helloleaf/id6777497478" target="_blank" rel="noopener" class="link-pill">App Store ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Notezo -->
+      <article class="card reveal">
+        <div class="card-media media-notezo">
+          <span class="status status-dev">● In development</span>
+          <div class="app-tile svg-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg></div>
+        </div>
+        <div class="card-body">
+          <h3>Notezo</h3>
+          <p class="card-tag">AI Voice-to-Content App · iOS / Android</p>
+          <p class="card-desc">A full-stack AI app that transcribes voice recordings and turns them into structured written content — notes, blogs, emails, summaries — using OpenAI Whisper and GPT-4o-mini. Features auth, a freemium credits/subscription system, folders, and translation across 50+ languages.</p>
+          <div class="tags">
+            <span>React Native</span><span>Supabase</span><span>Edge Functions</span><span>Whisper</span><span>GPT-4o</span>
+          </div>
+          <div class="card-links">
+            <span class="link-pill link-muted">Case study coming soon</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kapsul -->
+      <article class="card reveal">
+        <div class="card-media media-kapsul">
+          <span class="status status-live">● Live on App Store</span>
+          <img class="app-tile" src="assets/kapsul.png" alt="Kapsul app icon" />
+        </div>
+        <div class="card-body">
+          <h3>Kapsul</h3>
+          <p class="card-tag">Shared Disposable-Camera App · iOS</p>
+          <p class="card-desc">A cross-platform social app built around a shared disposable film camera — friends shoot one roll together and the photos "develop" and reveal later. Includes custom live filters and native black &amp; white / vivid image processing baked on capture.</p>
+          <div class="tags">
+            <span>React Native</span><span>Expo</span><span>expo-camera</span><span>Supabase</span><span>Image Processing</span>
+          </div>
+          <div class="card-links">
+            <a href="https://apps.apple.com/us/app/kapsul-shared-camera/id6775930492" target="_blank" rel="noopener" class="link-pill">App Store ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="group-label reveal">AI &amp; Computer Vision</p>
+    <div class="projects">
+
+      <!-- AIFitness -->
+      <article class="card reveal">
+        <div class="card-media media-fit">
+          <div class="app-tile svg-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8v8"/><path d="M4 9.5v5"/><path d="M18 8v8"/><path d="M20 9.5v5"/><path d="M6 12h12"/></svg></div>
+        </div>
+        <div class="card-body">
+          <h3>AIFitness</h3>
+          <p class="card-tag">Exercise Detection &amp; Rep Counter</p>
+          <p class="card-desc">A computer-vision app that detects and counts body-weight exercises like push-ups and squats in real time. Uses MediaPipe pose estimation and OpenCV to track body landmarks, calculate joint angles, count reps, and give live on-screen form feedback.</p>
+          <div class="tags">
+            <span>Python</span><span>MediaPipe</span><span>OpenCV</span><span>Pose Estimation</span>
+          </div>
+          <div class="card-links">
+            <span class="link-pill link-muted">Demo coming soon</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- RoomMagic -->
+      <article class="card reveal">
+        <div class="card-media media-room">
+          <div class="app-tile svg-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 14a2 2 0 0 1 4 0v2h16v-2a2 2 0 0 1 4 0v4H2z"/><path d="M6 18v2"/><path d="M18 18v2"/></svg></div>
+        </div>
+        <div class="card-body">
+          <h3>RoomMagic AI</h3>
+          <p class="card-tag">AI Interior Design Generator</p>
+          <p class="card-desc">Upload a photo of an empty room and AI furnishes and stages it across 15 interior styles, with smart multi-model orchestration (virtual staging → ControlNet → SDXL) for reliable, high-quality results.</p>
+          <div class="tags">
+            <span>Python</span><span>Flask</span><span>Replicate</span><span>SDXL</span><span>ControlNet</span>
+          </div>
+          <div class="card-links">
+            <span class="link-pill link-muted">Demo coming soon</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- MewMatch -->
+      <article class="card reveal">
+        <div class="card-media media-mew">
+          <div class="app-tile svg-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.2a2 2 0 1 0-2 2"/><path d="M12 7.2v1.6L3.6 14a1 1 0 0 0 .5 1.85h15.8a1 1 0 0 0 .5-1.85L12 8.8"/></svg></div>
+        </div>
+        <div class="card-body">
+          <h3>MewMatch — Virtual Wardrobe</h3>
+          <p class="card-tag">AI Stylist Web App</p>
+          <p class="card-desc">Upload your clothes and an AI stylist avatar suggests outfit combinations for any event, with a styling chatbot and a calendar to plan outfits ahead. A full-stack React + Node web app.</p>
+          <div class="tags">
+            <span>React</span><span>Node / Express</span><span>PostgreSQL</span><span>OpenAI</span><span>Replicate</span>
+          </div>
+          <div class="card-links">
+            <span class="link-pill link-muted">Demo coming soon</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Academic / foundations -->
+    <p class="group-label reveal">Academic &amp; CS Foundations</p>
+    <div class="mini-grid">
+      <div class="mini reveal"><h4>Hotel Management System</h4><p>Console app with room booking, check-in/out &amp; billing — built on OOP (inheritance, encapsulation, polymorphism).</p><span>C++ · OOP</span></div>
+      <div class="mini reveal"><h4>Social Media Application</h4><p>Profiles, friend requests, messaging &amp; a dynamic news feed with a focus on data structures &amp; algorithmic efficiency.</p><span>C++ · DSA</span></div>
+      <div class="mini reveal"><h4>Face Detection Model</h4><p>Trained a computer-vision model for real-time face detection.</p><span>Python · OpenCV</span></div>
+      <div class="mini reveal"><h4>Hospital Management System</h4><p>Patient records, doctors, appointments &amp; billing — plus a normalized relational database version.</p><span>C++ · SQL</span></div>
+      <div class="mini reveal"><h4>Keyboard Password Locker</h4><p>Digital circuit that locks the keyboard after failed attempts, using logic gates, flip-flops &amp; an FSM.</p><span>Digital Logic &amp; Design</span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="about-grid">
+      <div class="about-photo reveal">
+        <img src="assets/mujtaba.jpg" alt="Mujtaba Mahmood Raja" />
+      </div>
+      <div class="about-text reveal">
+        <p class="section-kicker">About me</p>
+        <h2>I turn ideas into products that actually ship.</h2>
+        <p>I'm Mujtaba Mahmood Raja, a final-year BS Computer Science student at the University of Management and Technology, Lahore. I build AI-powered apps for mobile and web — and I take them all the way to launch, owning UI/UX, backend, AI integration, and App Store delivery.</p>
+        <p>My work spans React Native mobile apps, React &amp; Flask web apps, computer vision (OpenCV, MediaPipe), and AI integration with OpenAI (GPT, Whisper, Vision). Alongside development I work with data — Power BI and data analytics — and automation with n8n.</p>
+        <div class="soft-chips">
+          <span>Problem Solving</span><span>Teamwork</span><span>Communication</span><span>Time Management</span><span>Adaptability</span>
+        </div>
+        <div class="about-cta">
+          <a href="#contact" class="btn btn-primary">Work with me</a>
+          <!-- TODO: link your resume PDF -->
+          <a href="assets/Mujtaba-Mahmood-Raja-CV.pdf" download class="btn btn-ghost">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <p class="section-kicker">Toolbox</p>
+      <h2>Skills &amp; technologies</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cat reveal">
+        <h4>💻 Languages</h4>
+        <ul><li>C++</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li></ul>
+      </div>
+      <div class="skill-cat reveal">
+        <h4>📱 Mobile</h4>
+        <ul><li>React Native</li><li>Expo</li><li>iOS / App Store</li></ul>
+      </div>
+      <div class="skill-cat reveal">
+        <h4>🌐 Web</h4>
+        <ul><li>React</li><li>HTML</li><li>CSS</li><li>REST APIs</li></ul>
+      </div>
+      <div class="skill-cat reveal">
+        <h4>🤖 AI &amp; Computer Vision</h4>
+        <ul><li>OpenAI (GPT, Whisper, Vision)</li><li>OpenCV</li><li>MediaPipe</li><li>Pose Estimation</li></ul>
+      </div>
+      <div class="skill-cat reveal">
+        <h4>🗄️ Backend &amp; Data</h4>
+        <ul><li>Supabase / PostgreSQL</li><li>Edge Functions</li><li>Power BI</li><li>Data Analytics</li></ul>
+      </div>
+      <div class="skill-cat reveal">
+        <h4>⚙️ Tools</h4>
+        <ul><li>Git &amp; GitHub</li><li>n8n Automation</li><li>REST APIs</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section class="section" id="education">
+    <div class="section-head reveal">
+      <p class="section-kicker">Background</p>
+      <h2>Education &amp; certifications</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-col reveal">
+        <h4 class="edu-col-title">🎓 Education</h4>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div>
+              <p class="tl-when">Expected May 2026</p>
+              <h5>BS Computer Science</h5>
+              <p class="tl-where">University of Management and Technology (UMT), Lahore</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div>
+              <p class="tl-when">2022</p>
+              <h5>Intermediate — Computer Science (ICS)</h5>
+              <p class="tl-where">Kips College</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div>
+              <p class="tl-when">2020</p>
+              <h5>Matriculation</h5>
+              <p class="tl-where">Kips School</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="edu-col reveal">
+        <h4 class="edu-col-title">📜 Certifications</h4>
+        <div class="cert-list">
+          <div class="cert"><strong>n8n Workflow Automation</strong><span>Udemy</span></div>
+          <div class="cert"><strong>Power BI for Data Analytics</strong><span>365 Data Science · Certificate of Completion</span></div>
+          <div class="cert"><strong>Data Analytics</strong><span>365 Data Science</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner reveal">
+      <p class="section-kicker">Let's build something</p>
+      <h2>Have a project in mind?</h2>
+      <p class="section-lead">Whether it's an idea on a napkin or an existing app that needs new features and AI, I can take it from concept to launch. Let's talk.</p>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Mujtabaraja515@gmail.com&su=Project%20Inquiry" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Mujtabaraja515@gmail.com</a>
+      <div class="socials">
+        <!-- TODO: fill in your real profile URLs -->
+        <a href="https://github.com/Mujtaba-Raja" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/mujtaba-raja-443008259" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://apps.apple.com/app/helloleaf/id6777497478" target="_blank" rel="noopener">App Store</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mujtaba Mahmood Raja · Lahore, Pakistan 🌱</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
